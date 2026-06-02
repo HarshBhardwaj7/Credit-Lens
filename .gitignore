@@ -45,7 +45,3 @@ Thumbs.db
 # Cache
 *.cache
 .pytest_cache/
-
-# Large data files
-data/*.csv
-*.csv
